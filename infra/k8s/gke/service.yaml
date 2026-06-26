@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: efficient-stallman-2b1d25c228-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: efficient-stallman-2b1d25c228
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
